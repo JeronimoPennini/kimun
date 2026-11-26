@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <base href="/kimun/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Aprendé mapuzungun con Kimün. Lecciones ilustradas, pronunciación, práctica, repaso y vocabulario.">
+  <meta name="theme-color" content="#103c41">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Kimün">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="icons/kimun-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <title>Kimün · Aprendé mapuzungun</title>
+  <style>
+    html { color-scheme: light dark; background: #f6f1e5; color: #172626; }
+    body { margin: 0; font: 1rem system-ui, sans-serif; }
+    #inicio { min-height: 100dvh; display: grid; place-content: center; text-align: center; padding: 1.25rem; box-sizing: border-box; }
+    #inicio img { margin-inline: auto; border-radius: 1.35rem; }
+    #inicio p { max-width: 35ch; }
+    @media (prefers-color-scheme: dark) { html { background: #172626; color: #f6f1e5; } }
+  </style>
+</head>
+<body>
+  <main id="inicio" role="status">
+    <img src="icons/kimun-192.png" alt="" width="92" height="92">
+    <h1>Kimün</h1>
+    <p id="estado">Cargando las lecciones…</p>
+    <noscript>Activá JavaScript para abrir Kimün.</noscript>
+  </main>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

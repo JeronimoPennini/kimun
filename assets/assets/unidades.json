@@ -1,0 +1,286 @@
+[
+  {
+    "id": "introduccion",
+    "titulo": "Introducción al mapudungun",
+    "descripcion": "Primeras palabras y expresiones para empezar.",
+    "lecciones": [
+      {
+        "id": "introduccion-introduccion",
+        "titulo": "Primer encuentro",
+        "palabra_ids": [11, 40]
+      },
+      {
+        "id": "introduccion-primeras-palabras",
+        "titulo": "Primeras palabras",
+        "palabra_ids": [11, 1, 12, 40]
+      },
+      {
+        "id": "introduccion-vocales-grafemarios",
+        "titulo": "Vocales y formas de escritura",
+        "guia": "El mapudungun se escribe con distintos grafemarios. En esta lección, escuchá cómo suena ü en Küla y comparala con las vocales de Kiñe y Epu. La clase 2 presenta las seis vocales.",
+        "clase_url": "https://www.youtube.com/watch?v=mxVjQ4XSS3s",
+        "palabra_ids": [3, 1, 2]
+      }
+    ]
+  },
+  {
+    "id": "chalin",
+    "titulo": "Chalin",
+    "descripcion": "Saludos y despedidas.",
+    "lecciones": [
+      {
+        "id": "chalin-introduccion",
+        "titulo": "Introducción a los saludos",
+        "palabra_ids": [11, 52]
+      },
+      {
+        "id": "chalin-saludos",
+        "titulo": "Saludos y despedidas",
+        "clase_url": "https://www.youtube.com/watch?v=J44ZRWGU7n8",
+        "palabra_ids": [11, 13, 14, 15]
+      },
+      {
+        "id": "chalin-grupos",
+        "titulo": "Saludos a grupos y despedidas",
+        "palabra_ids": [46, 47, 48, 49, 50, 51, 52]
+      },
+      {
+        "id": "chalin-mas-familia",
+        "titulo": "Más saludos familiares",
+        "palabra_ids": [174, 175, 176]
+      }
+    ]
+  },
+  {
+    "id": "pentukun",
+    "titulo": "Pentukun",
+    "descripcion": "Expresiones para una conversación.",
+    "lecciones": [
+      {
+        "id": "pentukun-introduccion",
+        "titulo": "Introducción a la conversación",
+        "palabra_ids": [16, 17]
+      },
+      {
+        "id": "pentukun-conversacion",
+        "titulo": "Conversación",
+        "palabra_ids": [16, 17, 18, 19]
+      },
+      {
+        "id": "pentukun-preguntas",
+        "titulo": "Preguntas y respuestas en conversación",
+        "palabra_ids": [53, 54, 55, 56, 57, 58]
+      },
+      {
+        "id": "pentukun-interrogativos",
+        "titulo": "Palabras para preguntar",
+        "palabra_ids": [115, 116, 117, 118, 119, 120, 121, 122, 123]
+      },
+      {
+        "id": "pentukun-pronombres",
+        "titulo": "Pronombres personales",
+        "clase_url": "https://www.youtube.com/watch?v=mxVjQ4XSS3s",
+        "palabra_ids": [130, 131, 132, 133, 134, 135, 136, 137, 138]
+      },
+      {
+        "id": "pentukun-posesivos",
+        "titulo": "Posesivos para hablar de pertenencia",
+        "guia": "El posesivo va antes del sustantivo. Por ejemplo, ñi ruka puede significar «mi casa» o «su casa», según el contexto. Tami ruka es «tu casa».",
+        "clase_url": "https://www.youtube.com/watch?v=7negtQCyRMI",
+        "palabra_ids": [201, 202, 203, 204]
+      },
+      {
+        "id": "pentukun-expresiones",
+        "titulo": "Expresiones del día a día",
+        "palabra_ids": [153, 154, 155, 156, 157, 158]
+      },
+      {
+        "id": "pentukun-dialogo-cercano",
+        "titulo": "Conversación con alguien cercano",
+        "palabra_ids": [159]
+      },
+      {
+        "id": "pentukun-conectores",
+        "titulo": "Frases para seguir hablando",
+        "palabra_ids": [160, 161, 162, 163]
+      }
+    ]
+  },
+  {
+    "id": "rakin",
+    "titulo": "Rakin",
+    "descripcion": "Números del uno al diez y otros números.",
+    "lecciones": [
+      {
+        "id": "rakin-introduccion",
+        "titulo": "Introducción a los números",
+        "palabra_ids": [1, 2]
+      },
+      {
+        "id": "rakin-uno-diez",
+        "titulo": "Números del uno al diez",
+        "clase_url": "https://www.youtube.com/watch?v=7negtQCyRMI",
+        "palabra_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      {
+        "id": "rakin-mas-numeros",
+        "titulo": "Más números",
+        "palabra_ids": [20, 21, 22, 23]
+      },
+      {
+        "id": "rakin-trece-diecinueve",
+        "titulo": "Del trece al diecinueve",
+        "palabra_ids": [59, 60, 61, 62, 63, 64, 65]
+      },
+      {
+        "id": "rakin-decenas",
+        "titulo": "Del veintidós al cuarenta",
+        "palabra_ids": [66, 67, 68, 69]
+      },
+      {
+        "id": "rakin-centenas",
+        "titulo": "Decenas, centenas y mil",
+        "palabra_ids": [139, 140, 141, 142]
+      }
+    ]
+  },
+  {
+    "id": "renma-cuerpo",
+    "titulo": "Reñma y Che kalul",
+    "descripcion": "Vocabulario de familia y cuerpo.",
+    "lecciones": [
+      {
+        "id": "renma-cuerpo-introduccion",
+        "titulo": "Introducción a familia y cuerpo",
+        "palabra_ids": [24, 27]
+      },
+      {
+        "id": "renma-familia",
+        "titulo": "Familia",
+        "palabra_ids": [24, 25, 26]
+      },
+      {
+        "id": "che-kalul-cuerpo",
+        "titulo": "Cuerpo",
+        "palabra_ids": [27, 28, 29, 30, 31]
+      },
+      {
+        "id": "che-kalul-cabeza",
+        "titulo": "Rostro y cabeza",
+        "palabra_ids": [70, 71, 72]
+      },
+      {
+        "id": "che-kalul-movimiento",
+        "titulo": "Partes del cuerpo",
+        "palabra_ids": [73, 74, 75, 76, 77, 78, 79]
+      },
+      {
+        "id": "chalin-renma",
+        "titulo": "Saludos en familia",
+        "palabra_ids": [124, 125, 126, 127, 128, 129]
+      }
+    ]
+  },
+  {
+    "id": "naturaleza-cotidiano",
+    "titulo": "Naturaleza, colores y vida cotidiana",
+    "descripcion": "Vocabulario de naturaleza, colores y vida cotidiana.",
+    "lecciones": [
+      {
+        "id": "naturaleza-cotidiano-introduccion",
+        "titulo": "Introducción a naturaleza y vida cotidiana",
+        "palabra_ids": [12, 35]
+      },
+      {
+        "id": "naturaleza-lugares",
+        "titulo": "Naturaleza y lugares",
+        "palabra_ids": [12, 32, 33, 34]
+      },
+      {
+        "id": "colores",
+        "titulo": "Colores",
+        "palabra_ids": [38, 39]
+      },
+      {
+        "id": "cotidiano",
+        "titulo": "Vida cotidiana",
+        "palabra_ids": [35, 36, 37]
+      },
+      {
+        "id": "naturaleza-paisajes",
+        "titulo": "Paisajes y lugares",
+        "palabra_ids": [80, 81, 82, 83, 84, 85, 86]
+      },
+      {
+        "id": "naturaleza-cielo",
+        "titulo": "Cielo y elementos",
+        "palabra_ids": [87, 88, 89, 90, 91, 92, 93, 94, 95]
+      },
+      {
+        "id": "naturaleza-fauna-patagonica",
+        "titulo": "Fauna patagónica",
+        "clase_url": "https://www.youtube.com/watch?v=Gkx1CUxbP-Q",
+        "palabra_ids": [181, 182, 185]
+      },
+      {
+        "id": "naturaleza-oro",
+        "titulo": "Colores y materiales",
+        "palabra_ids": [38, 39, 192]
+      },
+      {
+        "id": "cotidiano-casa",
+        "titulo": "Objetos de la casa",
+        "palabra_ids": [96, 97, 98, 99, 100, 101, 102, 103]
+      },
+      {
+        "id": "cotidiano-alimentos",
+        "titulo": "Alimentos y cocina",
+        "clase_url": "https://www.youtube.com/watch?v=Gkx1CUxbP-Q",
+        "palabra_ids": [104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114]
+      },
+      {
+        "id": "cotidiano-tiempo",
+        "titulo": "Cuándo ocurre algo",
+        "palabra_ids": [143, 144, 145, 146, 147, 148, 149, 150, 151, 152]
+      },
+      {
+        "id": "cotidiano-momentos",
+        "titulo": "Momentos del día",
+        "palabra_ids": [164, 165, 166, 167, 168, 169, 170, 171, 172, 173]
+      }
+    ]
+  },
+  {
+    "id": "kimun",
+    "titulo": "Kimün y cosmovisión",
+    "descripcion": "Vocabulario de sabiduría y cosmovisión.",
+    "lecciones": [
+      {
+        "id": "kimun-introduccion",
+        "titulo": "Introducción a kimün y cosmovisión",
+        "palabra_ids": [40, 42]
+      },
+      {
+        "id": "kimun-sabiduria",
+        "titulo": "Sabiduría",
+        "palabra_ids": [40, 41]
+      },
+      {
+        "id": "kimun-cosmovision",
+        "titulo": "Cosmovisión",
+        "palabra_ids": [42, 43, 44, 45]
+      },
+      {
+        "id": "kimun-kultrum",
+        "titulo": "El kultrum",
+        "palabra_ids": [177]
+      },
+      {
+        "id": "kimun-vestimenta",
+        "titulo": "Vestimenta: el trariwe",
+        "clase_url": "https://www.youtube.com/watch?v=S1AjkI8tHDc",
+        "palabra_ids": [189]
+      }
+    ]
+  }
+]
